@@ -10,7 +10,7 @@ authors = [
 ]
 keywords = ["poster", "latex", "math", "typography", "number-theory"]
 dependencies = [
-    "pillow>=12.1.1",
+    "pillow>=12.2.0",
     "mpmath>=1.3",
 ]
 
